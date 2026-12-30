@@ -1,5 +1,5 @@
 ---
-title: 'AGrid.jl: Elastic wave propagation on unstructured 2D and 3D meshes with the grid method, verified bit for bit against its Fortran origin'
+title: 'AGrid.jl: Elastic wave propagation on unstructured 2D and 3D meshes with the grid method'
 tags:
   - Julia
   - seismology
@@ -13,7 +13,7 @@ authors:
     corresponding: true
     affiliation: 1
 affiliations:
-  - name: Geophysics, Faculty of Mathematics and Natural Sciences, Universitas Gadjah Mada, Yogyakarta, Indonesia
+  - name: Geophysics Laboratory, Faculty of Mathematics and Natural Sciences, Universitas Gadjah Mada, Yogyakarta, Indonesia
     index: 1
     ror: 03ke6d638
 date: 30 December 2026
