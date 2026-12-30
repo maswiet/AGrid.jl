@@ -1,0 +1,11 @@
+Manifest.toml
+test/Manifest.toml
+validation/work2d/
+validation/work3d/
+validation/fortran3d/b1/
+validation/fortran3d/b2/
+validation/fortran*/*.x
+*.mod
+*.o
+paper/*.pdf
+.DS_Store

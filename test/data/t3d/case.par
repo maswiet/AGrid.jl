@@ -1,0 +1,10 @@
+&par3d
+ nodefile='box.node', elefile='box.ele', outname='out', recfile='rec.txt'
+ nt=200, dt=2.0e-3, icheck=100, ssamp=50
+ model_type=2, matfile='mat.txt'
+ src_type=2, xso=10., yso=-20., zso=-60.
+ mxx=1.e12, myy=-0.5e12, mzz=-0.5e12, myz=0.3e12, mxz=-0.2e12, mxy=0.4e12
+ wavelet=1, f0=10.
+ abs_width=60., abs_refl=1.e-2
+ gridfile='grid.txt', gsamp=5
+/

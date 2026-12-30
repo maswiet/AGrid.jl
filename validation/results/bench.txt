@@ -1,0 +1,10 @@
+3D lamb F threads=1  it =    420  max|v| =  4.070E-04  elapsed    43.2 s
+3D lamb FN threads=1  it =    420  max|v| =  4.070E-04  elapsed    48.6 s
+3D lamb J threads=1  time loop 50.2 s, total 57.8 s
+2D hillA J threads=1  time loop 14.5 s, total 16.0 s
+3D lamb F threads=10  it =    420  max|v| =  4.070E-04  elapsed    11.4 s
+3D lamb FN threads=10  it =    420  max|v| =  4.070E-04  elapsed    11.9 s
+3D lamb J threads=10  time loop 12.7 s, total 20.6 s
+2D hillA J threads=10  time loop 9.0 s, total 10.4 s
+2D hillA F serial total 18.9 s
+2D hillA FN serial total 19.5 s

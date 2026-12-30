@@ -1,0 +1,10 @@
+&par3d
+ nodefile='hill20.node', elefile='hill20.ele', outname='H', recfile='rec.txt'
+ tmax=1.6, dt=2.5e-3, icheck=160, ssamp=40
+ model_type=2, matfile='mat.txt'
+ src_type=2, xso=-150., yso=100., zso=-450.
+ mxx=0.8e13, myy=-0.3e13, mzz=-0.5e13, myz=0.2e13, mxz=-0.6e13, mxy=0.4e13
+ wavelet=2, stffile='stf.txt'
+ abs_width=300., abs_refl=1.e-2
+ gridfile='grid.txt', gsamp=4
+/

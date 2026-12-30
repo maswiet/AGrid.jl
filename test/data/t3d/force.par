@@ -1,0 +1,8 @@
+&par3d
+ nodefile='box.node', elefile='box.ele', outname='force', recfile='rec.txt'   ! vertical point force
+ nt=200, dt=2.0e-3, icheck=100, isamp=2
+ vp0=3000., vs0=1732.05, rho0=2000.
+ src_type=1, xso=0., yso=0., zso=0., fx=1.e9, fy=0., fz=-1.e10
+ wavelet=2, stffile='stf.txt'
+ abs_width=60., abs_refl=1.e-2, abs_top=.false.
+/

@@ -1,0 +1,8 @@
+&par3d
+ nodefile='reg20.node', elefile='reg20.ele', outname='L', recfile='rec.txt'
+ nt=420, dt=4.0e-3, icheck=105, ssamp=20
+ model_type=1, vp0=3000., vs0=1732.05, rho0=2000.
+ src_type=1, xso=0., yso=0., zso=0., fx=0., fy=0., fz=-1.e10
+ wavelet=1, f0=3., t0=0.4
+ abs_width=300., abs_refl=1.e-2
+/

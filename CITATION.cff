@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AGrid.jl: elastic wave propagation on unstructured 2D and 3D meshes with the grid method"
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Suryanto
+    given-names: Wiwit
+    affiliation: Universitas Gadjah Mada
+    orcid: https://orcid.org/0000-0002-6275-7880
+repository-code: "https://github.com/maswiet/AGrid.jl"
+keywords: [seismology, wave propagation, unstructured mesh, Julia, grid method]
+references:
+  - type: thesis
+    authors: [{family-names: Bethmann, given-names: Falko}]
+    title: "Simulation of Seismic Wave Propagation on Unstructured Grids"
+    institution: {name: "Ludwig-Maximilians-Universität München"}
+    year: 2002

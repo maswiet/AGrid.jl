@@ -1,0 +1,46 @@
+===Parameters ================
+seisfile      =out
+nodefile      =rect.1.node
+cornerfile    =rect.1.ele
+edgesfile     =rect.node
+nt            =400
+dt            => will be calculated from stability criterion
+dx            =10.
+fac           =0.95
+---Boundaries-----------------
+ibound        =1
+---Model ---------------------
+model_type    =1
+vs0           =1730.
+vp0           =3000.
+rho0          =2000.
+---Source --------------------
+xso           =250.0
+zso           =150.0
+i_source_type =5
+i_wavelet_type=1
+f0            =15.
+alpha         =20.
+it0           =20
+---Receivers------------------
+irec          =2
+---Seismograms----------------
+isamp         =2
+---Snapshots---- --------------
+ssamp         =100
+---Junk-----------------------
+icheck        =100
+---Optional-------------------
+abs_side      =100.000000
+abs_bottom    =100.000000
+abs_refl      =1.E-3
+snp_format    =1
+seis_rot      =1
+src_angle     =0.000000
+mxx           =0.866025
+mzz           =-0.866025
+mxz           =-0.500000
+src_file      =none
+model_file    =none
+q_damp        =80.
+q_fref        =15.000000
